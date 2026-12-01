@@ -1,7 +1,7 @@
 {
-  "air_c": -1.6,
+  "air_c": -0.8,
   "lake_c": 1.5,
   "measured_at": "2026-12-01T05:35:57Z",
-  "published_at": "2026-12-01T08:00:02Z",
+  "published_at": "2026-12-01T09:00:02Z",
   "stale": true
 }
